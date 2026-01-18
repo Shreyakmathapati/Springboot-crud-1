@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title><style>
+body {
+	font-family: "Segoe UI", Arial, sans-serif;
+	background-image:url("https://img.freepik.com/premium-vector/network-connection-with-connect-people-icons-lines-dots-global-communication-background-design_618588-1082.jpg?w=1480");
+	height: 100vh;
+	margin: 0;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.calc-container {
+	background: #385084;
+	width: 350px;
+	height:420px;
+	padding: 30px;
+	border-radius: 15px;
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+	text-align: center;
+}
+
+h1 {
+	margin-bottom: 20px;
+	color: #333333;
+}
+
+input[type="text"] {
+	width: 90%;
+	padding: 10px;
+	margin: 10px 0;
+	border: 1px solid #cccccc;
+	border-radius: 8px;
+	font-size: 16px;
+	text-align: center;
+	transition: 0.2s;
+}
+input[type="num"] {
+	width: 90%;
+	padding: 10px;
+	margin: 10px 0;
+	border: 1px solid #cccccc;
+	border-radius: 8px;
+	font-size: 16px;
+	text-align: center;
+	transition: 0.2s;
+}
+input[type="date"] {
+	width: 90%;
+	padding: 10px;
+	margin: 10px 0;
+	border: 1px solid #cccccc;
+	border-radius: 8px;
+	font-size: 16px;
+	text-align: center;
+	transition: 0.2s;
+}
+
+input[type="text"]:focus {
+padding: 10px;
+	border-color: #4C8BF5;
+	outline: none;
+	box-shadow: 0 0 5px rgba(76, 139, 245, 0.5);
+}
+
+button {
+	width: 45%;
+	padding: 10px;
+	margin: 8px 5px;
+	border: none;
+	border-radius: 8px;
+	font-size: 16px;
+	cursor: pointer;
+	background: #4C8BF5;
+	color: white;
+	transition: 0.2s;
+}
+  
+
+button:hover {
+	background: #3b73d1;
+}
+
+.result-box {
+	width: 90%;
+	padding: 14px;
+	font-size: 18px;
+	border: 1px solid #4C8BF5;
+	border-radius: 8px;
+	margin-top: 20px;
+	background: #f0f7ff;
+	color: #333;
+}
+label{
+color:white;
+}
+</style>
+</head>
+<body>
+<div class="calc-container">
+<div align="center">
+ <form action="/add" method="post">
+ <table>
+ <tr>
+ <td><label  for="name">NAME</label></td>
+ <td><input    class="result-box"   type="text" name="name" id="name" placeholder="enter ur name"></td>
+ </tr>
+ <tr>
+ <td><label for="mobile">Mobile</label></td>
+ 
+ <td><input     class="result-box"  type="num" id="mobile" name="mobile" placeholder="enter ur number" ></td>
+ </tr>
+ <tr>
+ <td><label for="sal">Salary</label></td>
+ <td><input    class="result-box"  type="num" name="salary" id="sal" placeholder="enter salary">per year</td>
+ </tr>
+ <tr>
+ <td><label  for="dept">Department</label></td>
+ <td><input   class="result-box"  type="text" name="Department" id="dept" placeholder="enter ur department"></td>
+ </tr>
+ <tr>
+ <td><label for="doj">Date of Joining</label></td>
+ <td><input   class="result-box"  name="doj" type="date" id="doj"></td>
+ </tr>
+ <tr>
+ <td ><button>Add</button></tr></td>
+
+ 
+ </table>
+ </form>
+ <button>back</button>
+</div>
+</div>
+</body>
+</html>

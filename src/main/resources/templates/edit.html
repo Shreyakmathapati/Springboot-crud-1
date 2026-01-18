@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+<div class="calc-container">
+<div align="center">
+ <form action="/update" method="post">
+ <input type="hidden" name="id" th:value="${employee.id}">
+ <table>
+ <tr>
+ <td><label  for="name">NAME</label></td>
+ <td><input    class="result-box"   type="text" name="name" id="name" th:value="${employee.name}"  placeholder="enter ur name"></td>
+ </tr>
+ <tr>
+ <td><label for="mobile">Mobile</label></td>
+ 
+ <td><input     class="result-box"  type="num" id="mobile" name="mobile" th:value="${employee.mobile}"  placeholder="enter ur number" ></td>
+ </tr>
+ <tr>
+ <td><label for="sal">Salary</label></td>
+ <td><input    class="result-box"  type="num" name="salary" id="sal"th:value="${employee.salary}"  placeholder="enter salary">per year</td>
+ </tr>
+ <tr>
+ <td><label  for="dept">Department</label></td>
+ <td><input   class="result-box"  type="text" name="Department" id="dept"  th:value="${employee.Department}" placeholder="enter ur department"></td>
+ </tr>
+ <tr>
+ <td><label for="doj">Date of Joining</label></td>
+ <td><input   class="result-box"  name="doj" type="date"  th:value="${employee.doj}" id="doj"></td>
+ </tr>
+ <tr>
+ <td ><button>UPDATE</button></tr></td>
+
+ 
+ </table>
+ </form>
+ <button>back</button>
+</div>
+</div>
+
+</body>
+</html>
